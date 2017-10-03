@@ -8,4 +8,69 @@ API Governor is completely built of open source technologies and designed for sc
 
 ## What is the need for API Governor?
 
-Most of the API or service implementations were not designed for an API first approach. API Documentation, Developer engagement, API usage metrics were mostly afterthought and nice to have features as opposed to must have. Also, most often the actual API implementation might be based on a technology stack and a specific implementation on a specific technology stack may limit its API Mgmt. capabilities. For e.g., 
+Most of the API or service implementations were not designed for an API first approach. API Documentation, Developer engagement, API usage metrics were mostly afterthought and nice to have features as opposed to must have. Also, most often the actual API implementation might be based on a technology stack which may limit its API Mgmt. capabilities. For e.g., an API based out of Ruby of Rails would have trouble generating documentation using Swagger as Swagger Core does not support Rails at this time. Such an implementation could use API Governor to extend their API Mgmt. capabilities.
+
+## What is unique about API Governor?
+
+While the below sections details out the complete feature set of this framework, API Governor is built for scale. The complete solution stack is on kubernetes and specific pods for each Microservice, like API Proxy (Tomcat) pod, Redis pod, Logging pod etc.,
+
+The API Portal is built of Liferay, API Proxy with Spring and Tomcat run-time which will be installed and spawned by a button click.
+
+Below are the feature set that will be supported by the API Governor.
+
+1. Developer Portal
+  * API Documentation
+  * API Test console
+  * API Exchange
+  * Portal Role and User Mgmt.
+  * Register Apps and manage API Keys
+
+2. Governance
+  * Design time
+    * Security policies
+    * SLA
+  * Run time
+    * Thresholding
+    * API Versioning
+
+3. Monitoring
+  * API level checks
+    * API calls categorization
+    * API call errors
+  * System level checks
+    * CPU
+    * Memory
+    * Disk
+    * Load
+    * Network
+  * Process/Application Checks
+    * Process identification
+    * Threading information
+    * Memory Utilization
+  * Message Flow checks
+    * Active clients
+    * Request/response messages
+    * Response codes
+    * Connect failures
+
+4. Dashboard
+  * Proxy traffic
+    * Plots overall traffic for all of the APIs in an organization
+    * Represents the number of API requests and responses
+  * Developer engagement
+    * Measures the average number of API calls for registered developers during the selected period of time
+    * Shows you active and highly active developers
+   * Developer Apps
+    * Traffic for your top-performing developer apps for the selected time period
+
+5. API Testing
+  * Test case execution
+   * Group of HTTP calls executed sequentially 
+   * Uptime
+   * Performance
+   * Correctness (policy and function)
+  * Test run scheduling
+   * Multi environment configuration
+   * Location based testing
+
+
