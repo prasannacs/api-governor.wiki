@@ -73,4 +73,6 @@ Below are the feature set that will be supported by the API Governor.
    * Multi environment configuration
    * Location based testing
 
+## Architecture
 
+![](https://layerstak.files.wordpress.com/2017/10/architecture.jpg)
