@@ -77,22 +77,22 @@ Below are the feature set that will be supported by the API Governor.
 
 ![](https://layerstak.files.wordpress.com/2017/10/architecture.jpg)
 
-System Architecture
+## System Architecture
 
-API Portal Server
+### API Portal Server
 API Portal Server is responsible for developer engagement and API listing. API Portal will be used by the Unify API developers to list and publish their APIs. API Developers will have the ability to subscribe to the APIs listed and get authorized through a process to access these APIs. The APIs will be authorized through OAuth2 protocol.
-API Proxy layer
+### API Proxy layer
 API Proxy layer is responsible to implement the policies at runtime defined for the API in the API Portal. SLA and Security policies defined in the Portal Server are cached in the API Proxy layer and implemented through spring interceptors. API Proxy will also interface with the Identity provider to authenticate the calls and authorize using OAuth2. Section 1.1.2 details the key service components needed to implement the solution
 
 The solution is spanned out on Google Cloud Platform.
 
 1. API Proxy Layer
-Spring Boot Containerized images on Kubernetes.
-Redis cache on Compute instance
-NoSQL Audit store on Compute instance
-Nginx HTTP LB on Compute instance
+* Spring Boot Containerized images on Kubernetes.
+* Redis cache on Compute instance
+* NoSQL Audit store on Compute instance
+* Nginx HTTP LB on Compute instance
 
 2. Developer Portal Layer
-LIFERAY on Compute instance
-User Mgmt using IAM
+* LIFERAY on Compute instance
+* User Mgmt using IAM
 
