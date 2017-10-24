@@ -82,7 +82,7 @@ Below are the feature set that will be supported by the API Governor.
 ### API Portal Server
 API Portal Server is responsible for developer engagement and API listing. API Portal will be used by the Unify API developers to list and publish their APIs. API Developers will have the ability to subscribe to the APIs listed and get authorized through a process to access these APIs. The APIs will be authorized through OAuth2 protocol.
 ### API Proxy layer
-API Proxy layer is responsible to implement the policies at runtime defined for the API in the API Portal. SLA and Security policies defined in the Portal Server are cached in the API Proxy layer and implemented through spring interceptors. API Proxy will also interface with the Identity provider to authenticate the calls and authorize using OAuth2. Section 1.1.2 details the key service components needed to implement the solution
+API Proxy layer is responsible to implement the policies at runtime defined for the API in the API Portal. SLA and Security policies defined in the Portal Server are cached in the API Proxy layer and implemented through spring interceptors. API Proxy will also interface with the Identity provider to authenticate the calls and authorize using OAuth2. Below are key service components leveraged to implement the solution
 
 The solution is spanned out on Google Cloud Platform.
 
